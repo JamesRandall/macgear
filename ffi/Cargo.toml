@@ -1,0 +1,13 @@
+[package]
+name = "gear-ffi"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lib]
+name = "gear"
+crate-type = ["staticlib"]
+
+[dependencies]
+gear-core = { path = "../core" }
+serde_json = "1"

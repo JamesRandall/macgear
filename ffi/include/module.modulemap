@@ -1,0 +1,5 @@
+module CGear {
+    header "gear.h"
+    link "gear"
+    export *
+}

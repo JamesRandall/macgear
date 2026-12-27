@@ -1,0 +1,15 @@
+Which cartridges need something that can't be told from their ROMs (core/src/cart.rs: the lists of CRCs
+for serial EEPROMs, paddles, European televisions, Korean mappers and memory in the cartridge) was taken
+from game_db.h in Gearsystem, a Sega Master System and Game Gear emulator:
+https://github.com/drhelius/Gearsystem
+Copyright (C) 2013 Ignacio Sanchez
+
+This program is free software: you can redistribute it and/or modify it under the terms of the GNU General
+Public License as published by the Free Software Foundation, either version 3 of the License, or any later
+version.
+
+This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the
+implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License
+for more details.
+
+Version 3 of the licence is in MacGear's own LICENSE.
