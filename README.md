@@ -94,8 +94,6 @@ The core's own tests cover stepping and going back, states, breakpoints, mappers
 - **Video**: FluBBa's SMS VDP Test 1.31 is right in all 55 of its tests: 19 of data, 16 of the rest and 20 of sprites.
 - **FM**: every instrument, at three pitches, against Nuked-OPLL, which was made from pictures of the chip itself. Most waves agree to 0.92 or better, where 1 is the same; the worst is 0.74.
 
-No commercial games and no BIOS have been tried yet, and neither the picture nor the sound has been compared with a real console's.
-
 ## What it doesn't do yet
 
 - Video memory written to faster than the chip could manage is written all the same: a real one drops some.
