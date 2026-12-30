@@ -109,3 +109,13 @@ The core's own tests cover stepping and going back, states, breakpoints, mappers
 To Frank Cringle for ZEXALL, and the authors of [SingleStepTests](https://github.com/SingleStepTests); to FluBBa for the VDP test; to Charles MacDonald, Maxim and everyone at [SMS Power!](https://www.smspower.org), who found out how it all works and wrote it down; to Wouter Vermaelen and Joost Damad, for measuring the YM2413; and to Nuke.YKT, for a model of it to compare ours with. None of their code is in MacGear. Which cartridges need something they don't say was taken from [Gearsystem](https://github.com/drhelius/Gearsystem)'s list, by Ignacio Sanchez. Licences are in `Licences/`.
 
 MacGear is free under the GPL, version 3 or later. Game Gear, Master System, SG-1000 and Light Phaser are other people's trademarks, and they have nothing to do with this.
+
+## Licensing
+
+This project is publicly distributed under the GNU General Public License, version 3 or later.
+
+James Randall, as copyright holder, retains the right to distribute and license his original code under alternative terms, including incorporation into proprietary commercial products published under the Playable Things brand.
+
+Third-party components remain subject to their respective licences. This statement does not alter the rights granted to recipients under the GNU General Public License.
+
+The lists of cartridges in `core/src/cart.rs` are from Gearsystem, under the GPL, and aren't covered by the statement above: see [Licences](Licences).
