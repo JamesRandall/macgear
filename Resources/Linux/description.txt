@@ -1,0 +1,5 @@
+Description: Game Gear and Master System emulator
+ MacGear emulates the Game Gear, the Master System and the SG-1000. It has a
+ game library, save states and rewind, the FM sound chip, a Light Phaser
+ worked by the mouse, a debugger that steps backwards, windows that look
+ inside the hardware, and an MCP server for AI agents (macgear-mcp).

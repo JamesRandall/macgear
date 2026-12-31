@@ -1,7 +1,7 @@
 import Foundation
 import GearAgent
 import GearKit
-import SwiftUI
+import Observation
 
 /// What agents have done here.
 @MainActor @Observable

@@ -365,7 +365,8 @@ struct SeaplaneScreen: View {
                     dot(0, y, across, 3, Color(red: 0.16 + f * 0.84, green: 0.34 + f * 0.34, blue: 0.78 - f * 0.12))
                 }
                 for (i, cloud) in [(10, 7, 16), (62, 13, 20), (112, 4, 13)].enumerated() {
-                    let x = (cloud.0 + 420 - Int(t * (2 + Double(i)))) % 140 - 24
+                    // (Later in the hour that's below nothing, and so would % be.)
+                    let x = ((cloud.0 + 420 - Int(t * (2 + Double(i)))) % 140 + 140) % 140 - 24
                     for r in 0..<4 { dot(x + (3 - r) * 2 - r % 2, cloud.1 + r, cloud.2 - (3 - r) * 4 + r, 1, .white.opacity(r == 3 ? 0.55 : 0.9)) }
                 }
                 // Islands, the near ones faster and greener.
@@ -401,22 +402,6 @@ struct SeaplaneScreen: View {
         .background(.black, in: RoundedRectangle(cornerRadius: 14))
         .padding(.vertical, 16)
     }
-}
-
-/// What MacGear shows when it opens.
-enum LaunchScreen: String, CaseIterable, Identifiable {
-    case welcome, console, library
-    var id: String { rawValue }
-    static let key = "launchScreen"
-    var title: String {
-        switch self {
-        case .welcome: "The Welcome Screen"
-        case .console: "The Console"
-        case .library: "The Game Library"
-        }
-    }
-    static var preference: LaunchScreen { AppSettings.store.string(forKey: key).flatMap(LaunchScreen.init) ?? .welcome }
-    nonisolated static let atLaunch: LaunchScreen = AppSettings.store.string(forKey: key).flatMap(LaunchScreen.init) ?? .welcome
 }
 
 /// With the welcome screen as the opening screen, MacGear's a place to

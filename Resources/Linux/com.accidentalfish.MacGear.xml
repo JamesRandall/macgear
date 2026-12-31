@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- The files MacGear opens, for the desktop's file manager. (The ROMs' types are the desktop's own already, but for .mv.) -->
+<mime-info xmlns="http://www.freedesktop.org/standards/shared-mime-info">
+  <mime-type type="application/x-sg1000-rom">
+    <comment>SG-1000 ROM</comment>
+    <glob pattern="*.sg"/>
+    <glob pattern="*.mv"/>
+  </mime-type>
+  <mime-type type="application/x-macgear-state">
+    <comment>MacGear save state</comment>
+    <generic-icon name="application-x-generic"/>
+    <glob pattern="*.macgearstate"/>
+  </mime-type>
+</mime-info>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>com.accidentalfish.MacGear</id>
+  <name>MacGear</name>
+  <summary>A Game Gear and Master System emulator</summary>
+  <developer id="com.jamesdrandall">
+    <name>James Randall</name>
+  </developer>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <url type="homepage">https://github.com/JamesRandall/macgear</url>
+  <url type="bugtracker">https://github.com/JamesRandall/macgear/issues</url>
+  <launchable type="desktop-id">com.accidentalfish.MacGear.desktop</launchable>
+  <description>
+    <p>
+      The Game Gear and the Master System, with the SG-1000 they grew out
+      of, and the FM sound chip that Japan had. It comes with four small
+      programs of its own, and plays the cartridges you own.
+    </p>
+    <ul>
+      <li>A game library, with your own covers</li>
+      <li>Save states, rewind, screenshots and movies</li>
+      <li>A debugger that steps backwards, and windows that look inside the hardware</li>
+      <li>Tools for AI agents to drive the console you're watching</li>
+    </ul>
+  </description>
+  <categories>
+    <category>Game</category>
+    <category>Emulator</category>
+  </categories>
+  <content_rating type="oars-1.1"/>
+  <provides>
+    <binary>macgear</binary>
+    <mediatype>application/x-gamegear-rom</mediatype>
+    <mediatype>application/x-sms-rom</mediatype>
+    <mediatype>application/x-sg1000-rom</mediatype>
+  </provides>
+  <requires>
+    <display_length compare="ge">768</display_length>
+  </requires>
+  <supports>
+    <control>keyboard</control>
+    <control>pointing</control>
+    <control>gamepad</control>
+  </supports>
+</component>
