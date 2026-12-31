@@ -36,6 +36,7 @@ enum SettingsWindow {
         return PreferencesPage {
             PreferencesGroup {
                 ComboRow("When \(App.name) opens, show", items: all.map(\.title), selected: all.firstIndex(of: LaunchScreen.preference) ?? 0) { AppSettings.store.set(all[$0].rawValue, forKey: LaunchScreen.key) }
+                Updates.row()
             }
             PreferencesGroup(title: "Console", description: "They’re all related, but not everything runs in all of them. The first Master System has only one height of picture, and doubles only some sprites. Some games change their language or their name by where the console was sold, and European televisions are slower, at 50 pictures a second. Changing any of these starts the game again.") {
                 pick("Console", nil, [("auto", "Whichever the game is for"), ("gamegear", "Game Gear"), ("mastersystem", "Master System"), ("mastersystem1", "The First Master System"), ("sg1000", "SG-1000")], \.console) { m.setupChanged() }
